@@ -2,7 +2,22 @@
 
 # Apply advanced GitHub Copilot techniques
 Discover new ways to leverage advanced GitHub Copilot techniques within a Python repository to implement an interactive HTML form and an Application Programming Interface (API) endpoint. 
-Gain more practical experience by using this repository that contains a Python Web Application that hosts a Travel Weather API.
+
+## Quick Start
+
+1. Clone this repository or open it in GitHub Codespaces
+2. Install dependencies: `pip install -r requirements.txt`
+3. Run the application: `python main.py`
+4. Access the API at `http://localhost:8000`
+5. View interactive API documentation at `http://localhost:8000/docs`
+6. Run tests: `pytest tests/`
+
+## Project Structure
+
+- `main.py` - FastAPI application with Weather API endpoints
+- `tests/` - Test suite using pytest
+- `data/` - Historical weather data by country and city
+
 
 [![Powered by Awesome Copilot](https://img.shields.io/badge/Powered_by-Awesome_Copilot-blue?logo=githubcopilot)](https://aka.ms/awesome-github-copilot)
 
